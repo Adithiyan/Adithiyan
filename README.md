@@ -1,6 +1,6 @@
 # Hi, I'm Adithiyan 👋
 
-AI Engineer at **Ericsson** (Ottawa) · I build production LLM & agent systems and research how they fail.
+AI Engineer (Ottawa) · I build production LLM & agent systems and research how they fail.
 
 ### 🔬 Research
 
@@ -9,8 +9,8 @@ AI Engineer at **Ericsson** (Ottawa) · I build production LLM & agent systems a
 
 ### 🛠️ Recent work
 
-- AI agent governance layer for a 200+ engineer org (security scans, suitability reviews)
-- LLM observability pipeline for log/test triage (Grafana), saving 4+ eng hours/week
+- AI agent governance and tooling for engineering teams
+- LLM-driven observability for faster issue triage
 - Multi-agent RAG with LangGraph + OpenAI Agents SDK (Vector Institute)
 
 ### 🧰 Stack
